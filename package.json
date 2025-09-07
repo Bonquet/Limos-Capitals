@@ -1,0 +1,28 @@
+{
+  "name": "limos-capitals",
+  "version": "0.1.0",
+  "description": "Financial management and capital tracking system for limousine and transportation service businesses",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo &quot;Error: no test specified&quot; && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Bonquet/Limos-Capitals.git"
+  },
+  "keywords": [
+    "limousine",
+    "transportation",
+    "capital",
+    "finance",
+    "management"
+  ],
+  "author": "",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/Bonquet/Limos-Capitals/issues"
+  },
+  "homepage": "https://github.com/Bonquet/Limos-Capitals#readme",
+  "dependencies": {},
+  "devDependencies": {}
+}
